@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# build and run output
+out/
+output/
+*.log
+
+# local secrets: never commit a keypair or an API key
+*.keypair.json
+keypair*.json
+.env
+.env.*
+credentials
